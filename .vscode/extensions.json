@@ -1,6 +1,8 @@
 {
   "recommendations": [
     "beardedbear.beardedtheme",
-    "catppuccin.catppuccin-vsc-icons"
+    "catppuccin.catppuccin-vsc-icons",
+    "asvetliakov.vscode-neovim",
+    "subframe7536.custom-ui-style"
   ]
 }
