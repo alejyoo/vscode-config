@@ -1,6 +1,8 @@
 vim.g.mapleader = ' '
 local map = vim.keymap.set
 
+vim.cmd('nmap <leader>s :w<cr>')
+
 vim.opt.clipboard = 'unnamedplus'
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
@@ -40,9 +42,13 @@ if vim.g.vscode then
         {'n', '<leader>wv', 'workbench.action.splitEditor'},
         {'n', '<leader>wh', 'workbench.action.splitEditorDown'},
 
-        {'n', '<leader>t', 'workbench.action.toggleSidebarVisibility'}
-    }
+        {'n', '<leader>t', 'workbench.action.toggleSidebarVisibility'},
+        {'n', '<leader>y', 'workbench.action.terminal.toggleTerminal'},
 
+        {'n', '<leader>nf', 'explorer.newFile'},
+        {'n', '<leader>df', 'deleteFile'},
+        {'n', '<leader>rf', 'renameFile'}
+    }
     for _, m in ipairs(vscode_mappings) do
         map(m[1], m[2], function() vim.fn.VSCodeNotify(m[3]) end, opts)
     end

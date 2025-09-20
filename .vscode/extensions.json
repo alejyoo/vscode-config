@@ -3,6 +3,15 @@
     "beardedbear.beardedtheme",
     "catppuccin.catppuccin-vsc-icons",
     "asvetliakov.vscode-neovim",
-    "subframe7536.custom-ui-style"
+    "subframe7536.custom-ui-style",
+    "antfu.file-nesting",
+    "github.copilot",
+    "github.copilot-chat",
+    "eamodio.gitlens",
+    "wix.vscode-import-cost",
+    "usernamehw.errorlens",
+    "s-nlf-fh.glassit",
+    "lewxdev.vscode-glyph",
+    "ms-vscode-remote.remote-wsl"
   ]
 }
